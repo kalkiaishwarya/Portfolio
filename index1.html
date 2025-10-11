@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="./style1.css">
+  <title>Kalki Aishwarya.B</title>
+</head>
+<style>
+
+</style>
+
+<body>
+  <!-- header section code -->
+  <header class="header">
+    <a href="#home" class="logo">Kalki Aishwarya.B</a>
+    <i class='bx  bxl-menu' id="menu-icon"></i>
+    <nav class="navbar">
+      <a href="#home">Home</a>
+      <a href="#about">About Me</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Project</a>
+      <a href="#contact">contact</a>
+    </nav>
+  </header>
+  <!--home section code-->
+  <section class="home" id="home">
+    <div class="home-img">
+      <img src="./profile.img.jpg" alt="profile image">
+    </div>
+
+    <div class="home-content">
+      <h3>Hello,Myself</h3>
+      <h1>Kalki Aishwarya.B</h1>
+      <h3>And I'm a <span class="multiple-text">Software Developer</span></h3>
+      <P>A passionate Software Developer Fresher with strong foundations in programming, problem-solving, and software
+        development. I enjoy building efficient, user-friendly applications and continuously learning new technologies.
+        My goal is to contribute to innovative projects while growing my skills in the software industry.</P>
+
+      <div class="social-media">
+        <a href="www.linkedin.com/in/kalkiaishwaryazzzzzzzzzzzzzzzzz"><i class='bx  bxl-linkedin'></i> </a>
+        <a href="#"><i class='bx  bxl-github'></i> </a>
+      </div>
+      <a href="new resume kalki.pdf" class="btn">Download CV</a>
+    </div>
+  </section>
+  <!--about section code-->
+  <section class="about" id="about">
+    <div class="about-content">
+      <h2 class="heading">About<span> Me</span></h2>
+      <h3>I'm a <span>Java Fullstack Developer</span></h3>
+      <p>I am a passionate Full Stack Developer with expertise in building responsive, scalable, and user-friendly web
+        applications.
+        Skilled in both front-end and back-end technologies, I enjoy solving real-world problems using clean code and
+        modern frameworks.
+        Always eager to learn and explore new tools to improve development efficiency.</p>
+      <a href="#" class="btn">Read More</a>
+    </div>
+    <div class="about-img">
+      <img src="./profile 2 .img.jpg" alt="about-image">
+    </div>
+    <div>
+    </div>
+  </section>
+  <title>Skills Section</title>
+  <style>
+    :root {
+      --bg-color: #fff;
+      --snd-bg-color: #d5fdf9;
+      --text-color: #000;
+      --main-color: #007f73;
+    }
+
+    body {
+      font-family: -apple-system, sans-serif;
+      background: var(--bg-color);
+      color: var(--text-color);
+      margin: 0;
+      padding: 40px;
+    }
+
+    .skills-section {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      justify-content: center;
+    }
+
+    /* Technical Skills */
+    .tech-skills {
+      flex: 1;
+      min-width: 300px;
+      /* background: var(--snd-bg-color); */
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    .tech-skills h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: var(--main-color);
+    }
+
+    .skill {
+      margin-bottom: 20px;
+    }
+
+    .skill p {
+      margin: 0 0 8px;
+      font-weight: bold;
+    }
+
+    .bar {
+      background: #ddd;
+      border-radius: 25px;
+      overflow: hidden;
+      height: 16px;
+    }
+
+    .bar span {
+      display: block;
+      height: 100%;
+      background: var(--main-color);
+      text-align: right;
+      padding-right: 8px;
+      font-size: 12px;
+      color: #fff;
+      border-radius: 25px;
+    }
+
+    /* Professional Skills */
+    .pro-skills {
+      flex: 1;
+      min-width: 300px;
+      /* background: var(--snd-bg-color); */
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .pro-skills h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: var(--main-color);
+    }
+
+    .circle-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 100px;
+      justify-content: center;
+    }
+
+    .circle {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: conic-gradient(var(--main-color) calc(var(--value) * 1%), #ddd 0);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-color);
+      font-weight: bold;
+      font-size: 16px;
+      position: relative;
+    }
+
+    .circle::after {
+      content: attr(data-label);
+      position: absolute;
+      bottom: -25px;
+      font-size: 14px;
+      font-weight: normal;
+    }
+  </style>
+  </head>
+
+  <body>
+    <section class="skills-section" id="skills">
+
+      <!-- Technical Skills -->
+      <div class="tech-skills">
+        <h2>Technical Skills</h2>
+        <div class="skill">
+          <p>HTML</p>
+          <div class="bar"><span style="width: 90%;">90%</span></div>
+        </div>
+        <div class="skill">
+          <p>CSS</p>
+          <div class="bar"><span style="width: 85%;">85%</span></div>
+        </div>
+        <div class="skill">
+          <p>JavaScript</p>
+          <div class="bar"><span style="width: 80%;">80%</span></div>
+        </div>
+        <div class="skill">
+          <p>MySQL</p>
+          <div class="bar"><span style="width: 75%;">75%</span></div>
+        </div>
+      </div>
+
+      <!-- Professional Skills -->
+      <div class="pro-skills">
+        <h2>Professional Skills</h2>
+        <div class="circle-container">
+          <div class="circle" style="--value:90;" data-label="Teamwork">90%</div>
+          <div class="circle" style="--value:85;" data-label="Creativity">85%</div>
+          <div class="circle" style="--value:70;" data-label="Project Mgmt">70%</div>
+          <div class="circle" style="--value:80;" data-label="Communication">80%</div>
+        </div>
+      </div>
+
+    </section>
+    <title>Projects</title>
+    <style>
+      :root {
+        --bg-color: #fff;
+        --snd-bg-color: #d5fdf9;
+        --text-color: #000;
+        --main-color: #007f73;
+      }
+
+      body {
+        font-family: -apple-system, sans-serif;
+        background: var(--bg-color);
+        color: var(--text-color);
+        margin: 0;
+        padding: 40px;
+      }
+
+      .projects-section {
+        max-width: 1200px;
+        margin: auto;
+        text-align: center;
+      }
+
+      .projects-section h2 {
+        font-size: 2rem;
+        margin-bottom: 20px;
+        color: var(--main-color);
+      }
+
+      .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 55px;
+      }
+
+      .project-card {
+        background: var(--bg-color);
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .project-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+      }
+
+      .project-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+
+      .project-content {
+        padding: 15px;
+      }
+
+      .project-content h3 {
+        margin: 10px 0;
+        color: var(--text-color);
+      }
+
+      .project-content p {
+        font-size: 14px;
+        color: #444;
+      }
+
+      .project-content a {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 8px 15px;
+        background: var(--main-color);
+        color: #fff;
+        text-decoration: none;
+        border-radius: 6px;
+        transition: background 0.3s;
+      }
+
+      .project-content a:hover {
+        background: #005f56;
+      }
+    </style>
+    </head>
+
+    <body>
+      <section class="projects-section" id="projects">
+        <h2>Latest Projects</h2>
+        <div class="projects-grid">
+
+          <div class="project-card">
+            <img src="tech.img.png" alt="Project 1">
+            <div class="project-content">
+              <h3>Tech Conference</h3>
+              <p>Our mission is to explore the future of technology—from Artificial Intelligence and Cloud Computing to
+                Cybersecurity and Web Development—and inspire the next generation of tech pioneers</p>
+              <a href="C:\Users\Kalki Aishwarya.B\OneDrive\Documents\portfolio2\project1">View Project</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="./sky banner.jpg" alt="Project 2">
+            <div class="project-content">
+              <h3>Skyhigh Adventures-travel agency</h3>
+              <p>Discover, explore, travel beyond. This project is a travel and adventure booking 
+                platform with a focus on immersive experiences and breathtaking destinations.</p>
+              <a href="project1/">View Project</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="to do list.jpg" alt="Project 3">
+            <div class="project-content">
+              <h3>E-commerce Site</h3>
+              <p>A fully responsive e-commerce template with product pages and cart design.</p>
+              <a href="">View Project</a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+      <!DOCTYPE html>
+
+  <title>Contact Details</title>
+  <style>
+    :root {
+      --bg-color: #ffffff;   /* plain white background */
+      --card-bg: #fff;
+      --text-color: #333;
+      --main-color: #007f73;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 40px;
+      background: var(--bg-color); /* removed snd-bg-color */
+      color: var(--text-color);
+    }
+
+    .contact-section {
+      max-width: 700px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .contact-section h2 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+      color: var(--main-color);
+      font-weight: bold;
+    }
+
+    .contact-card {
+      background: var(--card-bg);
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: left;
+      display: inline-block;
+      min-width: 350px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      margin: 15px 0;
+      font-size: 16px;
+    }
+
+    .contact-item span.icon {
+      font-size: 22px;
+      margin-right: 12px;
+    }
+
+    .contact-item strong {
+      color: var(--main-color);
+    }
+  </style>
+</head>
+<body>
+  <section class="contact-section" id="contact">
+    <h2>Contact Details</h2>
+
+    <div class="contact-card">
+      <div class="contact-item">
+        <span class="icon">📧</span>
+        <p><strong>Email:</strong> kalkiaishwarya@gmail.com</p>
+      </div>
+      <div class="contact-item">
+        <span class="icon">📞</span>
+        <p><strong>Phone:</strong> +91 9688333502</p>
+      </div>
+      <div class="contact-item">
+        <span class="icon">📍</span>
+        <p><strong>Location:</strong> Chennai, Tamil Nadu, India</p>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
+
+
+    </body>
+
+</html>
