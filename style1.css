@@ -199,10 +199,88 @@ span{
     font-size: 1.6rem;
     margin: 2rem 0 3rem;
  }
- /* .tech-skills,
-.pro-skills {
-  background: transparent;   /* remove background */
-  /* box-shadow: none;          remove shadow if you want */
-  /* padding: 20px;             keep spacing */
-  /* border-radius: 0;          optional, removes rounded corners */
-/* } */ 
+/* --- SKILLS SECTION STYLES --- */
+
+.skills-section {
+    padding: 60px 20px;
+    background-color: #ffffff; /* Light background for contrast */
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.skills-section h2 {
+    font-size: 2.8em;
+    color: #007f73;
+    margin-bottom: 80px;
+    margin-top: 80px;
+}
+
+/* --- GRID LAYOUT --- */
+
+.skills-grid {
+    display: grid;
+    /* Sets up 3 columns for desktop/large screens */
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px; /* Space between categories */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- CATEGORY BOX STYLES --- */
+
+.skills-category {
+    background-color: #f4f4f4;
+    padding: 25px;
+    border-radius: 8px;
+    text-align: left;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.skills-category:hover {
+    transform: translateY(-5px); /* Subtle lift effect on hover */
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.skills-category h3 {
+    font-size: 1.4em;
+    color: #000; /* Highlight color for headers */
+    margin-top: 0;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 10px;
+}
+
+/* --- LIST STYLES --- */
+
+.skills-category ul {
+    list-style: none; /* Remove default bullet points */
+    padding: 0;
+    margin: 0;
+}
+
+.skills-category li {
+    padding: 8px 0;
+    font-size: 1.1em;
+    color: #494949;
+    border-bottom: 1px dotted #b9b8b8;
+}
+
+.skills-category li:last-child {
+    border-bottom: none; /* No border on the last item */
+}
+
+/* --- RESPONSIVENESS (Mobile/Tablet) --- */
+
+@media (max-width: 900px) {
+    .skills-grid {
+        /* Changes to 2 columns on tablets */
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}
+
+@media (max-width: 600px) {
+    .skills-grid {
+        /* Changes to 1 column on mobile phones */
+        grid-template-columns: 1fr; 
+    }
+}

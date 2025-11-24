@@ -40,10 +40,10 @@
         My goal is to contribute to innovative projects while growing my skills in the software industry.</P>
 
       <div class="social-media">
-        <a href="www.linkedin.com/in/kalkiaishwaryazzzzzzzzzzzzzzzzz"><i class='bx  bxl-linkedin'></i> </a>
-        <a href="#"><i class='bx  bxl-github'></i> </a>
+        <a href="https://www.linkedin.com/in/kalkiaishwarya/"><i class='bx bxl-linkedin'></i> </a>
+        <a href="https://github.com/kalkiaishwarya"><i class='bx  bxl-github'></i> </a>
       </div>
-      <a href="new resume kalki.pdf" class="btn">Download CV</a>
+      <a href="Kalki Aishwarya.pdf" class="btn">Download CV</a>
     </div>
   </section>
   <!--about section code-->
@@ -72,269 +72,341 @@
       --text-color: #000;
       --main-color: #007f73;
     }
+ /* --- SKILLS SECTION STYLES --- */
 
-    body {
-      font-family: -apple-system, sans-serif;
-      background: var(--bg-color);
-      color: var(--text-color);
-      margin: 0;
-      padding: 40px;
-    }
+.skills-section {
+    padding: 60px 20px;
+    background-color: #ffffff; /* Light background for contrast */
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
 
-    .skills-section {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 40px;
-      justify-content: center;
-    }
+.skills-section h2 {
+    font-size: 2.8em;
+    color: #007f73;
+    margin-bottom: 80px;
+    margin-top: 80px;
+}
 
-    /* Technical Skills */
-    .tech-skills {
-      flex: 1;
-      min-width: 300px;
-      /* background: var(--snd-bg-color); */
-      padding: 20px;
-      border-radius: 12px;
-      box-shadow: 0 4px 4px rgba(0, 0, 0, 0.1);
-    }
+/* --- GRID LAYOUT --- */
 
-    .tech-skills h2 {
-      text-align: center;
-      margin-bottom: 20px;
-      color: var(--main-color);
-    }
+.skills-grid {
+    display: grid;
+    /* Sets up 3 columns for desktop/large screens */
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px; /* Space between categories */
+    max-width: 1200px;
+    margin: 0 auto;
+}
 
-    .skill {
-      margin-bottom: 20px;
-    }
+/* --- CATEGORY BOX STYLES --- */
 
-    .skill p {
-      margin: 0 0 8px;
-      font-weight: bold;
-    }
+.skills-category {
+    background-color: #f4f4f4;
+    padding: 25px;
+    border-radius: 8px;
+    text-align: left;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
 
-    .bar {
-      background: #ddd;
-      border-radius: 25px;
-      overflow: hidden;
-      height: 16px;
-    }
+.skills-category:hover {
+    transform: translateY(-5px); /* Subtle lift effect on hover */
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
 
-    .bar span {
-      display: block;
-      height: 100%;
-      background: var(--main-color);
-      text-align: right;
-      padding-right: 8px;
-      font-size: 12px;
-      color: #fff;
-      border-radius: 25px;
-    }
+.skills-category h3 {
+    font-size: 1.4em;
+    color: #000; /* Highlight color for headers */
+    margin-top: 0;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 10px;
+}
 
-    /* Professional Skills */
-    .pro-skills {
-      flex: 1;
-      min-width: 300px;
-      /* background: var(--snd-bg-color); */
-      padding: 20px;
-      border-radius: 12px;
-      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    }
+/* --- LIST STYLES --- */
 
-    .pro-skills h2 {
-      text-align: center;
-      margin-bottom: 20px;
-      color: var(--main-color);
-    }
+.skills-category ul {
+    list-style: none; /* Remove default bullet points */
+    padding: 0;
+    margin: 0;
+}
 
-    .circle-container {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 100px;
-      justify-content: center;
-    }
+.skills-category li {
+    padding: 8px 0;
+    font-size: 1.1em;
+    color: #494949;
+    border-bottom: 1px dotted #b9b8b8;
+}
 
-    .circle {
-      width: 120px;
-      height: 120px;
-      border-radius: 50%;
-      background: conic-gradient(var(--main-color) calc(var(--value) * 1%), #ddd 0);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--text-color);
-      font-weight: bold;
-      font-size: 16px;
-      position: relative;
-    }
+.skills-category li:last-child {
+    border-bottom: none; /* No border on the last item */
+}
 
-    .circle::after {
-      content: attr(data-label);
-      position: absolute;
-      bottom: -25px;
-      font-size: 14px;
-      font-weight: normal;
+/* --- RESPONSIVENESS (Mobile/Tablet) --- */
+
+@media (max-width: 900px) {
+    .skills-grid {
+        /* Changes to 2 columns on tablets */
+        grid-template-columns: repeat(2, 1fr); 
     }
+}
+
+@media (max-width: 600px) {
+    .skills-grid {
+        /* Changes to 1 column on mobile phones */
+        grid-template-columns: 1fr; 
+    }
+}
   </style>
   </head>
 
   <body>
-    <section class="skills-section" id="skills">
+ <section id="skills" class="skills-section">
+    <h2>My Skills🎯</h2>
+    <div class="skills-grid">
+        <div class="skills-category">
+            <h3>&#9881; Technical Languages</h3>
+            <ul>
+                <li>🌐 HTML& 🎨 CSS</li>
+                <li>⚡ JavaScript </li>
+                <li>⚛️ React.js</li>
+               <li>☕ Java</li>
+               <li>💎 C / C++</li>
+               <li>🐬 MySQL </li>
+               <li>🌱 Spring Boot</li>
+              <li>🔒 Spring Security</li>
+              <li>🍃 MongoDB</li>
+               <li>🏗️ Spring MVC<li>
+              
+            </ul>
+        </div>
+        
+        <div class="skills-category">
+            <h3>&#128736; Frameworks & Tools</h3>
+            <ul>
+                <li>⚛️ React.js &🖼️ Vue.js</li>
+                <li>🟩 Node.js</li>
+                <li>🎨 Tailwind CSS/ 🅱️ Bootstrap</li>
+                <li>🐙 Git & GitHub</li>
+                <li>🖌️ Figma &🎨 Adobe XD</li>
+                <li>📝 VS Code</li>
+                <li>👨‍💻 IntelliJ IDEA / Eclipse</li>
+                <li>📮 Postman</li>
+                <li>🔧 Maven</li>
+                <li>🌐 REST API Testing Tools</li>             
+   
+           
+            </ul>
+        </div>
+        
+        <div class="skills-category">
+            <h3>&#128172; Methodology & Soft Skills</h3>
+            <ul>
+                <li>⚡ Agile & Scrum</li>
+                <li>🧠 Problem Solving</li>
+                <li>✍️ Technical Writing</li>
+                <li>🤝 Cross-functional Collaboration</li>
+                <li>📊 Project Management</li>
+                <li>🗣️ Effective Communication</li>
+                <li>🎯 Time Management</li>
+                <li>🧩 Critical Thinking</li>
+                <li>🔄 Adaptability</li>
+                <li>🤝 Team Leadership</li>
+            </ul>
+        </div>
+        
+    </div>
+</section>
 
-      <!-- Technical Skills -->
-      <div class="tech-skills">
-        <h2>Technical Skills</h2>
-        <div class="skill">
-          <p>HTML</p>
-          <div class="bar"><span style="width: 90%;">90%</span></div>
-        </div>
-        <div class="skill">
-          <p>CSS</p>
-          <div class="bar"><span style="width: 85%;">85%</span></div>
-        </div>
-        <div class="skill">
-          <p>JavaScript</p>
-          <div class="bar"><span style="width: 80%;">80%</span></div>
-        </div>
-        <div class="skill">
-          <p>MySQL</p>
-          <div class="bar"><span style="width: 75%;">75%</span></div>
-        </div>
-      </div>
-
-      <!-- Professional Skills -->
-      <div class="pro-skills">
-        <h2>Professional Skills</h2>
-        <div class="circle-container">
-          <div class="circle" style="--value:90;" data-label="Teamwork">90%</div>
-          <div class="circle" style="--value:85;" data-label="Creativity">85%</div>
-          <div class="circle" style="--value:70;" data-label="Project Mgmt">70%</div>
-          <div class="circle" style="--value:80;" data-label="Communication">80%</div>
-        </div>
-      </div>
-
+     
     </section>
     <title>Projects</title>
     <style>
-      :root {
-        --bg-color: #fff;
-        --snd-bg-color: #d5fdf9;
-        --text-color: #000;
-        --main-color: #007f73;
-      }
+      /* Basic Reset and Variables */
+:root {
+    --primary-color: #007f73; /* Blue */
+    --secondary-color: #007f73; /* Dark Gray */
+    --background-color: #f4f7f6; /* Light Gray */
+    --card-background: #ffffff; /* White */
+    --shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
 
-      body {
-        font-family: -apple-system, sans-serif;
-        background: var(--bg-color);
-        color: var(--text-color);
-        margin: 0;
-        padding: 40px;
-      }
+body {
+    font-family: -apple-system, sans-serif;
+    padding: 0;
+    background-color: var(--background-color);
+    color: var(--secondary-color);
+}
 
-      .projects-section {
-        max-width: 1200px;
-        margin: auto;
-        text-align: center;
-      }
+/* Project Section Styling */
+#projects {
+    padding: 80px 20px;
+    text-align: center;
+}
 
-      .projects-section h2 {
-        font-size: 2rem;
-        margin-bottom: 20px;
-        color: var(--main-color);
-      }
+#projects h2 {
+    font-size: 2.8em;
+    margin-bottom: 40px;
+    color: var(--primary-color);
+}
 
-      .projects-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-        gap: 55px;
-      }
+/* Container for all project cards */
+.projects-container {
+    display: grid;
+    /* This creates a responsive grid: minimum column size is 300px, 
+       and it fills the container width with as many columns as possible. */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
 
-      .project-card {
-        background: var(--bg-color);
-        border-radius: 12px;
-        overflow: hidden;
-        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-        transition: transform 0.3s ease, box-shadow 0.3s ease;
-      }
+/* Individual Project Card Styling */
+.project-card {
+    background-color: var(--card-background);
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    overflow: hidden; /* Ensures image corners match card corners */
+    text-align: left;
+    transition: transform 0.3s ease;
+    padding-bottom: 20px;
+}
 
-      .project-card:hover {
-        transform: translateY(-5px);
-        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
-      }
+.project-card:hover {
+    transform: translateY(-5px); /* Lift effect on hover */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
 
-      .project-card img {
-        width: 100%;
-        height: 200px;
-        object-fit: cover;
-      }
+.project-image {
+    width: 100%;
+    height: auto; /* Maintain aspect ratio */
+    max-height: 200px;
+    object-fit: cover; /* Ensures the image covers the area without distortion */
+    margin-bottom: 15px;
+}
 
-      .project-content {
-        padding: 15px;
-      }
+.project-card h3 {
+    font-size: 1.8em;
+    color: var(--secondary-color);
+    margin: 0 20px 10px;
+}
 
-      .project-content h3 {
-        margin: 10px 0;
-        color: var(--text-color);
-      }
+.description, .technologies {
+    padding: 0 20px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
 
-      .project-content p {
-        font-size: 14px;
-        color: #444;
-      }
+.technologies {
+    font-size: 0.8em;
+    color: #6c757d; /* Lighter text for technologies */
+}
 
-      .project-content a {
-        display: inline-block;
-        margin-top: 10px;
-        padding: 8px 15px;
-        background: var(--main-color);
-        color: #fff;
-        text-decoration: none;
-        border-radius: 6px;
-        transition: background 0.3s;
-      }
+/* Links Styling */
+.links {
+    padding: 0 20px;
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
 
-      .project-content a:hover {
-        background: #005f56;
-      }
+.links a {
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.live-link {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.live-link:hover {
+    background-color: #007f73; /* Darker blue on hover */
+}
+
+.github-link {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+.github-link:hover {
+    background-color: #1d2124; /* Darker gray on hover */
+}
+
+/* Media Query for smaller screens (e.g., phones) */
+@media (max-width: 600px) {
+    .projects-container {
+        /* On small screens, force a single column layout */
+        grid-template-columns: 1fr; 
+    }
+    
+    .links {
+        /* Stack the links vertically for better tapping */
+        flex-direction: column;
+    }
+}
+      
     </style>
     </head>
-
     <body>
-      <section class="projects-section" id="projects">
-        <h2>Latest Projects</h2>
-        <div class="projects-grid">
-
-          <div class="project-card">
-            <img src="tech.img.png" alt="Project 1">
-            <div class="project-content">
-              <h3>Tech Conference</h3>
-              <p>Our mission is to explore the future of technology—from Artificial Intelligence and Cloud Computing to
-                Cybersecurity and Web Development—and inspire the next generation of tech pioneers</p>
-              <a href="C:\Users\Kalki Aishwarya.B\OneDrive\Documents\portfolio2\project1">View Project</a>
+      <section id="projects">
+        <h2>My Projects 🚀</h2>
+        
+        <div class="projects-container">
+            <div class="project-card">
+                <img src="project2/logo.img.jpg" alt="" class="project-image">
+                <h3>SkyHigh Adventures</h3>
+                <p class="description">
+                   SkyHigh Adventurous is a travel agency that offers exciting and memorable adventure trips. We plan safe, comfortable, 
+                   and enjoyable tours for anyone who loves exploring new places. Whether it's trekking, road trips, weekend getaways, or vacation tours, 
+                   we provide well-organized packages to make your journey easy and fun. With SkyHigh Adventurous, every trip becomes a simple, smooth, and adventurous experience.
+                </p>
+                <p class="technologies">
+                    **Technologies:** HTML5, CSS3 (Flexbox/Grid), JavaScript (React),Bootstrap / Tailwind CSS
+                </p>
+                <div class="links">
+                    <a href=" C:\Users\Kalki Aishwarya.B\OneDrive\Documents\portfolio2\project2\index.html" target="_blank" class="live-link">View Live</a>
+                    <a href="https://github.com/kalkiaishwarya/Travel-Booking" target="_blank" class="github-link">GitHub Repo</a>
+                </div>
             </div>
-          </div>
 
-          <div class="project-card">
-            <img src="./sky banner.jpg" alt="Project 2">
-            <div class="project-content">
-              <h3>Skyhigh Adventures-travel agency</h3>
-              <p>Discover, explore, travel beyond. This project is a travel and adventure booking 
-                platform with a focus on immersive experiences and breathtaking destinations.</p>
-              <a href="project1/">View Project</a>
+            <div class="project-card">
+                <img src="Electro-Bootstrap-1.0.0/elctro-store.png" alt="Screenshot of Project 2" class="project-image">
+                <h3>Electro-Store</h3>
+                <p class="description">
+                    Electro Store offers a wide range of high-quality electronic products at affordable prices. From smartphones and laptops to smart gadgets, accessories, 
+                    and home appliances, we provide the latest technology to make your life easier and smarter.With trusted brands, secure shopping, and excellent customer service.
+                <p class="technologies">
+                    **Technologies:** HTML5, CSS3, JavaScript (Fetch API),React.js / Angular / Vue.js,Bootstrap / Tailwind CSS
+                </p>
+                <div class="links">
+                    <a href="C:\Users\Kalki Aishwarya.B\OneDrive\Documents\portfolio2\Electro-Bootstrap-1.0.0\index.html" target="_blank" class="live-link">View Live</a>
+                    <a href="https://github.com/kalkiaishwarya/project-ElectroStore" target="_blank" class="github-link">GitHub Repo</a>
+                </div>
             </div>
-          </div>
-
-          <div class="project-card">
-            <img src="to do list.jpg" alt="Project 3">
-            <div class="project-content">
-              <h3>E-commerce Site</h3>
-              <p>A fully responsive e-commerce template with product pages and cart design.</p>
-              <a href="">View Project</a>
+             <div class="project-card">
+                <img src="invoice-generator-master/Invoice Generator Banner.png" alt="Screenshot of Project 3" class="project-image">
+                <h3>Invoice Generator</h3>
+                <p class="description">
+                    The Invoice Generator is a simple and efficient web application designed to create, manage, and download invoices quickly. 
+                    It allows users to enter client details, add multiple items, automatically calculate totals, and generate a professional invoice in PDF format.
+                    ensures billing accuracy through automated calculations and a user-friendly interface.
+                
+                </p>
+                <p class="technologies">
+                    **Technologies:** HTML5, CSS3, JavaScript (or React if you want), Bootstrap / Tailwind for styling
+                </p>
+                <div class="links">
+                    <a href="C:\Users\Kalki Aishwarya.B\OneDrive\Documents\portfolio2\invoice-generator-master\index.html" target="_blank" class="live-link">View Live</a>
+                    <a href="" target="_blank" class="github-link">GitHub Repo</a>
+                </div>
             </div>
-          </div>
-
+             
         </div>
-      </section>
+    </section> 
       <!DOCTYPE html>
 
   <title>Contact Details</title>
@@ -353,70 +425,118 @@
       background: var(--bg-color); /* removed snd-bg-color */
       color: var(--text-color);
     }
+      /* Basic Form Reset and Container Styling */
+     
+.contact-form-container {
+    max-width: 600px;
+    margin: 10px auto; 
+    padding: 30px;
+    background-color: #ffffff; 
+    border-radius: 8px;
+    box-shadow: 0 0px 5px rgba(0, 0, 0, 0.1);
+    font-family: system-ui, -apple-system,sans-serif
+}
 
-    .contact-section {
-      max-width: 700px;
-      margin: auto;
-      text-align: center;
+.contact-form-container h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+   
+}
+
+.form-group {
+    margin-bottom: 10px;
+}
+
+.form-group label {
+    display: block; 
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+    font-size: 16px;
+}
+
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; 
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #007f73; 
+    outline: none; 
+}
+
+.submit-btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background-color: #007f73; 
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #007f73
+}
+
+@media (max-width: 480px) {
+    .contact-form-container {
+        margin: 20px 10px;
+        padding: 20px;
     }
 
-    .contact-section h2 {
-      font-size: 2rem;
-      margin-bottom: 30px;
-      color: var(--main-color);
-      font-weight: bold;
+    .form-group input, 
+    .form-group textarea, 
+    .submit-btn {
+        font-size: 15px;
     }
-
-    .contact-card {
-      background: var(--card-bg);
-      padding: 30px;
-      border-radius: 12px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-      text-align: left;
-      display: inline-block;
-      min-width: 350px;
-    }
-
-    .contact-item {
-      display: flex;
-      align-items: center;
-      margin: 15px 0;
-      font-size: 16px;
-    }
-
-    .contact-item span.icon {
-      font-size: 22px;
-      margin-right: 12px;
-    }
-
-    .contact-item strong {
-      color: var(--main-color);
-    }
+}
   </style>
 </head>
 <body>
-  <section class="contact-section" id="contact">
+  <section class="contact-form-container">
+      <section class="contact-section" id="contact">
     <h2>Contact Details</h2>
 
-    <div class="contact-card">
-      <div class="contact-item">
-        <span class="icon">📧</span>
-        <p><strong>Email:</strong> kalkiaishwarya@gmail.com</p>
-      </div>
-      <div class="contact-item">
-        <span class="icon">📞</span>
-        <p><strong>Phone:</strong> +91 9688333502</p>
-      </div>
-      <div class="contact-item">
-        <span class="icon">📍</span>
-        <p><strong>Location:</strong> Chennai, Tamil Nadu, India</p>
-      </div>
-    </div>
-  </section>
-</body>
-</html>
+    <form action="YOUR_FORM_HANDLER_URL" method="POST" class="contact-form">
+        
+        <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="email">Email </label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="subject">Phone Number</label>
+            <input type="text" id="subject" name="subject">
+        </div>
 
-
+        <div class="form-group">
+            <label for="Location">Location</label>
+            <input type="text"id="Location" name="Location "required>
+        </div>
+        
+        <button type="submit" class="submit-btn">Send Message</button>
+        
+    </form>
+</section>
     </body>
-
 </html>
